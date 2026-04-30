@@ -51,7 +51,7 @@ export default function App() {
                   animate={{ opacity: 1, y: 0 }}
                   className="text-5xl md:text-8xl font-black uppercase tracking-tighter italic mb-4"
                 >
-                  Enter the <span className="text-indigo-500">Void</span>
+                  Enter the <span className="text-indigo-500">Arcade</span>
                 </motion.h1>
                 <motion.p 
                   initial={{ opacity: 0, y: 20 }}

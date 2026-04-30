@@ -14,7 +14,7 @@ export default function Navbar({ searchQuery, setSearchQuery, onHomeClick }) {
             <Gamepad2 className="w-6 h-6 text-white" />
           </div>
           <span className="text-xl font-bold tracking-tighter text-white uppercase italic">
-            Nova<span className="text-indigo-500">Games</span>
+            Injustice<span className="text-indigo-500">Arcade</span>
           </span>
         </motion.div>
 
